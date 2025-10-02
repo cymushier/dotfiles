@@ -1,0 +1,11 @@
+{
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.fontFamily": "MesloLGS NF, CaskaydiaCove Nerd Font, Cascadia Code PL, monospace",
+  "editor.formatOnSave": true,
+  "files.trimTrailingWhitespace": true,
+  "accessibility.signals.terminalBell": {
+    "sound": "off"
+  },
+  "terminal.integrated.enableVisualBell": false
+}
