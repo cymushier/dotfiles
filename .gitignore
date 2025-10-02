@@ -1,0 +1,8 @@
+
+# Backups
+*.bak.*
+# Zsh history (optional)
+.zsh_history
+# OS files
+.DS_Store
+Thumbs.db
